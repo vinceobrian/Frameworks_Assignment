@@ -1,0 +1,28 @@
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment folders
+venv/
+env/
+.venv/
+.env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Streamlit cache & logs
+.streamlit/
+logs/
+
+# Data files (large)
+data/metadata.csv
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Generated plots
+*.png
