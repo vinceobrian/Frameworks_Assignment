@@ -123,4 +123,4 @@ This assignment helped me practice:
 
 ## Notes
 
-* The full `metadata.csv` file is large, so it is **ignored in this repository**. Download it from [Kaggle: CORD-19 Research Challenge](https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge) and place it inside the `data/` folder before running the scripts.
+* The full `metadata.csv` file is large, so it is **ignored in this repository**. Download it from [Kaggle: COVID-19 Research Challenge](https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge) and place it inside the `data/` folder before running the scripts.
